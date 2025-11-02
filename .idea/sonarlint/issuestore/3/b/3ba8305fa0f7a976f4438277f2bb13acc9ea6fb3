@@ -1,0 +1,6 @@
+
+g	java:S1123"FDefine and throw a dedicated exception instead of using a generic one.(¼ÿ¾¹ÿÿÿÿÿ8Ò¢…äŸ1
+T
+java:S3416"2Update this logger to use "EmailSenderImpl.class".(ö¹æ±ûÿÿÿÿ8˜‘‡äŸ1
+z
+java:S21391"XEither log this exception and handle it, or rethrow it with some contextual information.(±Ÿ—±ÿÿÿÿÿ8ˆ˜ˆäŸ1
